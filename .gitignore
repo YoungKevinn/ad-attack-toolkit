@@ -1,0 +1,38 @@
+# ─────────────────────────────────────────────────────────────
+# AD Attack Toolkit — .gitignore
+# ─────────────────────────────────────────────────────────────
+
+# Loot — NEVER commit credentials, hashes, or captured data
+loot/
+*.ntds
+*.dit
+*.dmp
+*.ccache
+*.kirbi
+*.pfx
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Engagement notes (keep local)
+00_setup/scope.md
+reports/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Wordlists (too large for git)
+wordlists/
